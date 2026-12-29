@@ -200,3 +200,15 @@ dan-aquatic-ecology/
 <sub>🌊 Made for Dan, with the deepest oceans in mind.</sub>
 
 </div>
+
+<!-- ND-MORE:START -->
+
+---
+
+### More from Nice Dreamz LLC
+
+This project is one of many open source tools, apps and hardware builds from Nice Dreamz LLC.
+
+**[See every project and app →](https://nicedreamzwholesale.com/software/)** · [This project's page](https://nicedreamzwholesale.com/software/dan-aquatic-ecology/) · [Local AI models](https://nicedreamzwholesale.com/software/local-ai-models/) · [Work with me](https://nicedreamzwholesale.com/software/work-with-me/) · [claude-code-local](https://github.com/nicedreamzapp/claude-code-local)
+
+<!-- ND-MORE:END -->
